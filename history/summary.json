@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 408,
-    "timeDay": 348,
-    "timeWeek": 359,
+    "timeDay": 343,
+    "timeWeek": 358,
     "timeMonth": 372,
     "timeYear": 408,
     "dailyMinutesDown": {}
@@ -31,7 +31,7 @@
     "time": 324,
     "timeDay": 268,
     "timeWeek": 254,
-    "timeMonth": 262,
+    "timeMonth": 261,
     "timeYear": 324,
     "dailyMinutesDown": {
       "2026-08-31": 65,
@@ -53,9 +53,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 149,
-    "timeDay": 118,
-    "timeWeek": 140,
-    "timeMonth": 140,
+    "timeDay": 111,
+    "timeWeek": 139,
+    "timeMonth": 139,
     "timeYear": 150,
     "dailyMinutesDown": {
       "2026-09-04": 116,
