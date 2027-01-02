@@ -1,7 +1,7 @@
 url: https://api.rabapp.org/auth/realms/rabapp/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 122
-lastUpdated: 2027-01-02T01:05:58.929Z
+responseTime: 96
+lastUpdated: 2027-01-02T02:07:17.148Z
 startTime: 2025-11-04T19:00:16.347Z
 generator: Upptime <https://github.com/upptime/upptime>
